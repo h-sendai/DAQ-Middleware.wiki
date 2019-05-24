@@ -3,7 +3,7 @@ Welcome to the DAQ-Middleware wiki!
 ときどき寄せられる質問をまとめておくページです。
 
 - [DAQコンポーネント間で2MB以上のデータを送ることができない](#over_2MB)
-- [EPELリポジトリを有効にしているとOmniORBのアップデートが走る](#omiorb_42)
+- [EPELリポジトリを有効にしているとOmniORBのアップデートが走る](#omniorb_42)
 
 ## <a name="over_2MB">Q. DAQコンポーネント間で2MB以上のデータを送ることができない
 
