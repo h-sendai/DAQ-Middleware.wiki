@@ -32,4 +32,4 @@ run.pyにはgiopMaxMsgSizeを指定する-Mオプションがあるので-Mで
 大きさを指定してください。4MBを指定する場合は -M 4194304 と指定
 するか -M 4m と指定してください(mはMegaの意味)。
 
-
+参考: [ommiORBマニュアル:4.6  GIOP and interoperability options](http://omniorb.sourceforge.net/omni41/omniORB/omniORB004.html#toc24)
