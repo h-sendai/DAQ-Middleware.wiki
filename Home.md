@@ -3,6 +3,7 @@ Welcome to the DAQ-Middleware wiki!
 ときどき寄せられる質問をまとめておくページです。
 
 - [DAQコンポーネント間で2MB以上のデータを送ることができない](#over_2MB)
+- [EPELリポジトリを有効にしているとOmniORBのアップデートが走る](#omiorb_42)
 
 ## <a name="over_2MB">Q. DAQコンポーネント間で2MB以上のデータを送ることができない
 
@@ -33,3 +34,17 @@ run.pyにはgiopMaxMsgSizeを指定する-Mオプションがあるので-Mで
 するか -M 4m と指定してください(mはMegaの意味)。
 
 参考: [ommiORBマニュアル:4.6  GIOP and interoperability options](http://omniorb.sourceforge.net/omni41/omniORB/omniORB004.html#toc24)
+
+## <a name="omniorb_42">Q. EPELリポジトリを有効にしているとOmniORBのアップデートが走る
+
+A. SL 7/CentOS 7でDAQ-Middlewareをセットすると依存物として
+omniORB 4.1.7が インストールされます。 EPELリポジトリにある
+omniORBのバージョンは4.2.0です。 このためEPELリポジトリを有
+効にしているとomniORB 4.2.0へアップデートしようとして エラー
+で終了することがあります。 DAQ-Middleware側でomniORB 4.2.xを
+利用するパッケージはまだ行っておりません。 エラーになった場合は
+/etc/yum.confでomniORBパッケージをアップデートの対象 に
+しないように対処してください。 具体的には/etc/yum.confに以下
+の行を追加します。
+
+    exclude=omniORB*
