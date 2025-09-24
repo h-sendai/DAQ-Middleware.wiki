@@ -74,7 +74,7 @@ $ sudo make install
 
 以下のパッケージをインストールします。
 
--libxerces-c-dev
+- libxerces-c-dev
 - libxalan-c-dev
 - python3-dev
 - swig
