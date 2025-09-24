@@ -30,13 +30,13 @@ apt install uild-essential cmake uuid-dev pkg-config omniorb omniidl omniorb-nam
 ```
 
 curlが入っていないのでインストールしておきます:
-```
-apt install curl
+```console
+$ sudo apt install curl
 ```
 
 curlを使ってOpenRTM-aistのソースコードを取得します:
-```
-curl -LOJ https://github.com/OpenRTM/OpenRTM-aist/archive/refs/tags/v2.0.2.tar.gz
+```console
+$ curl -LOJ https://github.com/OpenRTM/OpenRTM-aist/archive/refs/tags/v2.0.2.tar.gz
 ```
 
 OpenRTM-aist-2.0.2.tar.gzというファイル名でダウンロードされますので
