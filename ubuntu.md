@@ -29,6 +29,14 @@ ubuntu 2404 LTSをふつうにインストールしてデスクトップとし�
 apt install uild-essential cmake uuid-dev pkg-config omniorb omniidl omniorb-nameserver libomniorb4-dev libboost-dev libboost-filesystem-dev
 ```
 
+omniorb-nameserverが自動起動するようにセットされるので
+とめておきます:
+
+```console
+root$ systemctl stop omniorb-namerserver
+root$ systemctl disable omniorb-nameserver
+```
+
 curlが入っていないのでインストールしておきます:
 ```console
 $ sudo apt install curl
