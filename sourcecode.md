@@ -61,4 +61,4 @@ DAQ-Middlewareソースコード内では``#ifdef``を使って両方の
 
 - [src/lib/lib.mk](../blob/master/src/lib/lib.mk) シェアードライブラリを作るルール
 - [src/mk/comp.mk](../blob/master/src/mk/comp.mk) DAQコンポーネントをコンパイルするときのルール
-- ]Distributions.mk](../blob/master/Distributions.mk) ディストリビューションの各種情報
+- [Distributions.mk](../blob/master/Distributions.mk) ディストリビューションの各種情報
