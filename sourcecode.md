@@ -60,5 +60,5 @@ DAQ-Middlewareソースコード内では``#ifdef``を使って両方の
 以下のmakefileの断片を作って、includeして使っています。
 
 - [src/lib/lib.mk](../blob/master/src/lib/lib.mk) シェアードライブラリを作るルール
-- [src/mk/comp.mk](../blob/master/src/mk/comp.mk) DAQコンポーネントをコンパイルするときのルール
+- [src/mk/comp.mk.in](../blob/master/src/mk/comp.mk.in) DAQコンポーネントをコンパイルするときのルールの雛型。``@RTM_CONFIG@``などにOpenRTM-aistのバージョンにあわせた値が入りインストールされる。
 - [Distributions.mk](../blob/master/Distributions.mk) ディストリビューションの各種情報
