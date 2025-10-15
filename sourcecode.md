@@ -37,8 +37,28 @@ AlmaLinux以外のLinuxディストリビューションでもコンパイル
 使っていましたが、最近のディストリビューションには含まれなく
 なってきたため、``/etc/os-release``を見て判定することにしました。
 
-## OpenRTM-aist
+以下のディストリビューション用の情報がすでに入っています。
+
+- Scientific Linux (5.0 - 7)
+- CentOS (5 - 9)
+- AlmaLinux (8 - 10)
+- Fedora
+- Debian (12 - 13)
+- Ubuntu
+- Arch Linux
+
+このファイルはいろいろなディレクトリにあるMakefileでincludeしています。
+
+## OpenRTM-aistのバージョン
 
 OpenRTM-aistには1.2と2.0のふたつのバージョンがありますが、
 DAQ-Middlewareソースコード内では``#ifdef``を使って両方の
 バージョンに対応しています。
+
+## Makefile
+
+以下のmakefileの断片を作って、includeして使っています。
+
+- [src/lib/lib.mk](../blob/master/src/lib/lib.mk) シェアードライブラリを作るルール
+- [src/mk/comp.mk](../blob/master/src/mk/comp.mk) DAQコンポーネントをコンパイルするときのルール
+- ]Distributions.mk](../blob/master/Distributions.mk) ディストリビューションの各種情報
