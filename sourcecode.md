@@ -22,8 +22,9 @@ omniORB 4.3が必要です。
 ## Distributions.mk
 
 AlmaLinux以外のLinuxディストリビューションでもコンパイル
-可能であるようにするためにDistributions.mkを用意して
-そこに以下の情報を書くようにしています。
+可能であるようにするために
+[Distributions.mk](../../Distributions.mk)
+を用意してそこに以下の情報を書くようにしています。
 
 - 使用するpythonのバージョン (Python2かPython3か)
 - pythonモジュールを置くディレクトリ
